@@ -1,0 +1,15 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Build artifacts
+*.bin
+*.o
+*.disasm
+*.log
+qemu.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,17 @@
+[package]
+name = "start"
+version = "0.1.0"
+edition = "2024"
+
+# Empty workspace to avoid conflict with parent ArceOS workspace
+[workspace]
+
+[dependencies]
+
+[profile.release]
+panic = "abort"
+lto = true
+opt-level = "s"
+
+[profile.dev]
+panic = "abort"
